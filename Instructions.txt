@@ -1,0 +1,16 @@
+Step 1 : Install all the libraries. Go to Terminal and enter "pip install library_name"
+         (Check the libraries.txt for all the libraries used in this project)
+
+Step 2 : Open the code in any of the code editor(VS code Preferred)
+
+Step 3 : Run the code
+
+Step 4 : Enable access to the Camera
+
+Step 5 : A Window pops up in the screen which uses the camera to identify the Gestures.
+
+Step 6 : Minimize the pop-up window and open the media app. (Currently YouTube)
+
+Step 7 : Use the list of Gestures mentioned in Gestures.txt in the YouTube to control it.
+
+THANK YOU

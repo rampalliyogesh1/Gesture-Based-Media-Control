@@ -1,0 +1,9 @@
+Libraries Required :
+
+Mediapipe
+
+PyAutoGUI
+
+OpenCV
+
+

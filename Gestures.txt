@@ -1,0 +1,13 @@
+Fist - Play
+
+Fist - Pause
+
+Palm - forwards 5 secs of video
+
+Index, middle finger - Next Video
+
+Index finger - Volume UP
+
+Index, middle, Ring finger - Volume Down
+
+Pinky, Ring - backward 5 secs of video
